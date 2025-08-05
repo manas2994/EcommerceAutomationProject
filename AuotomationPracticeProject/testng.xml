@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<!--<suite name="Suite" parallel="classes" thread-count="5">-->
+	<suite name="Suite">
+  <test thread-count="5" name="Test">
+	  
+	  <!--<parameter name="os" value="Windows"></parameter>-->
+<!--	  <parameter name="browser" value="chrome"></parameter>-->
+    <classes>
+		
+ <class name="TestCases.TC1_AccountRegistrationPage"/>
+     <class name="TestCases.TC2_PracticeFormRegistration"/>
+  <!--<class name="TestCases.TC3_WindowHandles"/>-->
+   <!-- <class name="TestCases.TC4_AlertWindow"/>
+      -->
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
+
